@@ -1,0 +1,7 @@
+1.  perform create a repository with your name and enrollment num store your file with command 
+
+
+
+2.  perform changes and commited project with branches 
+
+3.  perform clone repository and store your file with copy( in local storage) 
